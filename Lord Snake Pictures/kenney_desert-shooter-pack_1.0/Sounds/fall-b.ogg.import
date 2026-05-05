@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dee0xeybxdltn"
+path="res://.godot/imported/fall-b.ogg-c1e4179ce918bf19727fc481fdd99a88.oggvorbisstr"
+
+[deps]
+
+source_file="res://Lord Snake Pictures/kenney_desert-shooter-pack_1.0/Sounds/fall-b.ogg"
+dest_files=["res://.godot/imported/fall-b.ogg-c1e4179ce918bf19727fc481fdd99a88.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

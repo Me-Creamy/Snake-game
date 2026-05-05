@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ykft5f2ulnke"
+path="res://.godot/imported/hurt-b.ogg-93ebeb7e86aa2fa0f41a3d8366a244d0.oggvorbisstr"
+
+[deps]
+
+source_file="res://Lord Snake Pictures/kenney_desert-shooter-pack_1.0/Sounds/hurt-b.ogg"
+dest_files=["res://.godot/imported/hurt-b.ogg-93ebeb7e86aa2fa0f41a3d8366a244d0.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

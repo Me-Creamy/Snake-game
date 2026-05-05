@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cxjfxxfr6wjj3"
+path="res://.godot/imported/lose-b.ogg-dab56ea0c042f2ac8308a0b32b7cf664.oggvorbisstr"
+
+[deps]
+
+source_file="res://Lord Snake Pictures/kenney_desert-shooter-pack_1.0/Sounds/lose-b.ogg"
+dest_files=["res://.godot/imported/lose-b.ogg-dab56ea0c042f2ac8308a0b32b7cf664.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

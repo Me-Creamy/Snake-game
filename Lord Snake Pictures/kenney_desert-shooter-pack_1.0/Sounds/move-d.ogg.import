@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://df3r74f2n5o86"
+path="res://.godot/imported/move-d.ogg-efdc99135f79ddb811b21247ffd6415b.oggvorbisstr"
+
+[deps]
+
+source_file="res://Lord Snake Pictures/kenney_desert-shooter-pack_1.0/Sounds/move-d.ogg"
+dest_files=["res://.godot/imported/move-d.ogg-efdc99135f79ddb811b21247ffd6415b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

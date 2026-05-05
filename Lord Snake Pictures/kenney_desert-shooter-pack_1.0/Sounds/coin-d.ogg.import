@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cg1lk7eulcdp0"
+path="res://.godot/imported/coin-d.ogg-17b68d09a505939e6bbc03a3dda41f2b.oggvorbisstr"
+
+[deps]
+
+source_file="res://Lord Snake Pictures/kenney_desert-shooter-pack_1.0/Sounds/coin-d.ogg"
+dest_files=["res://.godot/imported/coin-d.ogg-17b68d09a505939e6bbc03a3dda41f2b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

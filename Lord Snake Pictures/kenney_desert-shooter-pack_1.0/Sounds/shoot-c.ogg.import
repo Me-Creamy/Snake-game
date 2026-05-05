@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cpb7tgnnlbjf6"
+path="res://.godot/imported/shoot-c.ogg-83f70aab42e266aa9a7dd781581972e9.oggvorbisstr"
+
+[deps]
+
+source_file="res://Lord Snake Pictures/kenney_desert-shooter-pack_1.0/Sounds/shoot-c.ogg"
+dest_files=["res://.godot/imported/shoot-c.ogg-83f70aab42e266aa9a7dd781581972e9.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

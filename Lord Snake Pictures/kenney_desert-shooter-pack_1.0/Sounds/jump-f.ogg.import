@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ebn3qufmbp4p"
+path="res://.godot/imported/jump-f.ogg-adc10e5698bb8e646e29c11cab02e656.oggvorbisstr"
+
+[deps]
+
+source_file="res://Lord Snake Pictures/kenney_desert-shooter-pack_1.0/Sounds/jump-f.ogg"
+dest_files=["res://.godot/imported/jump-f.ogg-adc10e5698bb8e646e29c11cab02e656.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

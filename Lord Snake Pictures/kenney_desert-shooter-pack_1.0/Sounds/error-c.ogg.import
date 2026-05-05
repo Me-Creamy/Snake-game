@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bykf7dwvd2bia"
+path="res://.godot/imported/error-c.ogg-d28f6a8490cc3b51ad77ca8e44b9556f.oggvorbisstr"
+
+[deps]
+
+source_file="res://Lord Snake Pictures/kenney_desert-shooter-pack_1.0/Sounds/error-c.ogg"
+dest_files=["res://.godot/imported/error-c.ogg-d28f6a8490cc3b51ad77ca8e44b9556f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
